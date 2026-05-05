@@ -23,11 +23,6 @@ public class Coordinate {
         return x == that.x && y == that.y;
     }
 
-    @Override
-    public int hashCode() {
-        return Objects.hash(x, y);
-    }
-
     public boolean isWithin(Coordinate bottomLeft, Coordinate topRight) {
         return bottomLeft.x <= this.x && this.x <= topRight.x && bottomLeft.y <= this.y && this.y <= topRight.y;
     }
