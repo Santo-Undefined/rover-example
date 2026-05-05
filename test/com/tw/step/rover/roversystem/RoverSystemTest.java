@@ -52,11 +52,12 @@ class RoverSystemTest {
         Navigator navigator = Navigator.create();
 
         commands.add(new MoveCommand(navigator,plateau));
+        commands.add(new MoveCommand(navigator,plateau));
 
         roverSystem.addRover(rover);
         roverSystem.addCommands(commands);
         roverSystem.execute();
 
-        assertEquals("0 0 N LOSS", roverSystem.toString());
+        assertEquals("0 1 N LOSS", roverSystem.toString());
     }
 }

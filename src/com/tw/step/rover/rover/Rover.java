@@ -56,7 +56,9 @@ public class Rover {
 
     @Override
     public String toString() {
-        return String.format("%s %s %s", coordinate.toString(), heading.toString(), roverState.toString());
-//        return coordinate.toString() + " " + heading.toString() + " " + roverState.state();
+        return String.format("%s %s %s",
+                coordinate.toString(),
+                heading.toString(),
+                roverState.toString());
     }
 }

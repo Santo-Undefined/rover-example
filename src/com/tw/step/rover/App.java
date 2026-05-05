@@ -20,7 +20,6 @@ public class App {
 
         RoverSystemScanner scanner = RoverSystemScanner.from(text);
         Navigator navigator = Navigator.create();
-//        Boundary boundary = new InfinitePlateau();
 
         Boundary boundary = new Plateau(new Coordinate(0,0), scanner.scanCoordinate());
         CommandCreator commandCreator = new CommandCreator();
