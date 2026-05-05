@@ -24,4 +24,7 @@ public class DeadRoverState implements RoverState {
     public RoverState move(Navigator navigator, Boundary boundary) {
         return this;
     }
+
+    @Override
+    public String toString() { return "LOSS"; }
 }
